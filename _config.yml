@@ -6,8 +6,6 @@ title: Spencer Hill # the website title (if blank, full name will be used instea
 first_name: Spencer
 middle_name:
 last_name: Hill
-contact_note: >
-  Please do not hesitate to reach out to me via email!
 description: Computer Science PhD Student @ UofT. # the ">" symbol means to ignore newlines until "footer_text:"
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
